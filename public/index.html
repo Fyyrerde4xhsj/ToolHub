@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToolHub | All-in-One Free Online Tools</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+</head>
+<body class="light-mode">
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="icon">🛠️</span>
+                <span class="text">ToolHub</span>
+            </div>
+            <div class="search-container">
+                <input type="text" id="toolSearch" placeholder="Search tools (e.g. JSON, Word Count)...">
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#tools">Tools</a>
+                <button id="themeToggle" aria-label="Toggle Theme">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>All-in-One Free Online Tools</h1>
+            <p>Fast, free, and 100% offline. Professional text and developer utilities at your fingertips.</p>
+            <a href="#tools" class="cta-button">Explore Tools</a>
+        </div>
+    </header>
+
+    <main id="tools" class="container">
+        <section class="recently-used" id="recentlyUsedSection" style="display: none;">
+            <h2 class="section-title">Recently Used</h2>
+            <div class="tools-grid" id="recentlyUsedGrid"></div>
+        </section>
+
+        <section class="tool-category">
+            <h2 class="section-title">✍️ Text Tools</h2>
+            <div class="tools-grid" id="textToolsGrid">
+                <!-- Text tools will be injected here -->
+            </div>
+        </section>
+
+        <section class="tool-category">
+            <h2 class="section-title">💻 Developer Tools</h2>
+            <div class="tools-grid" id="devToolsGrid">
+                <!-- Dev tools will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Tool Modal -->
+    <div id="toolModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Tool Name</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="tool-interface">
+                    <div class="input-area">
+                        <label for="toolInput">Input</label>
+                        <textarea id="toolInput" placeholder="Paste or type your content here..."></textarea>
+                        <div class="input-actions">
+                            <button id="clearInput" class="btn-secondary">Clear</button>
+                            <button id="pasteInput" class="btn-secondary">Paste</button>
+                            <button id="downloadOutput" class="btn-secondary" style="display:none;">Download .txt</button>
+                        </div>
+                    </div>
+                    
+                    <div id="toolControls" class="tool-controls">
+                        <!-- Tool specific controls will be injected here -->
+                    </div>
+
+                    <div class="output-area">
+                        <label for="toolOutput">Output</label>
+                        <div id="outputContainer">
+                            <textarea id="toolOutput" readonly placeholder="Result will appear here..."></textarea>
+                            <div id="livePreview" class="live-preview" style="display:none;"></div>
+                        </div>
+                        <div class="output-actions">
+                            <button id="copyOutput" class="btn-primary">Copy to Clipboard</button>
+                            <span id="copySuccess" class="toast">Copied!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 ToolHub. Built with Vanilla JavaScript. 100% Privacy Friendly.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
